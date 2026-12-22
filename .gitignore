@@ -7,3 +7,14 @@ build/
 .next/
 *.log
 GTSPlay-Replika-BACKUP/
+node_modules/
+node_modules_backup/
+node_modules*/
+GTSPlay-Replika-BACKUP/
+dist/
+build/
+.env
+.env.*
+!.env.example
+.vercel/
+*.log
