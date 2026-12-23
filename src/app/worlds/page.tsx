@@ -1,3 +1,5 @@
+'use client';
+
 import Link from 'next/link';
 import WorldSelector, { World } from '../components/WorldSelector';
 

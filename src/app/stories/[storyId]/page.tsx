@@ -1,5 +1,16 @@
 'use client';
 
+// Dynamic import AI chat component
+const MessageInput = dynamic(() => import('../components/Messages/Input'), { ssr: false });
+
+// Dynamic import AI chat component
+const MessageInput = dynamic(() => import('../components/Messages/Input'), { ssr: false });
+
+import dynamic from 'next/dynamic';
+
+import { useState } from 'react';
+'use client';
+
 import { useState } from 'react';
 import dynamic from 'next/dynamic';
 

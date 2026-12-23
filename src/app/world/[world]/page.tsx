@@ -1,5 +1,19 @@
 'use client';
 
+import { useParams } from 'next/navigation';
+import Link from 'next/link';
+import WorldSelector, { World } from '../../components/WorldSelector';
+
+const WORLDS: World[] = [
+  { id: 'fantasy', name: 'Fantasy', description: "A fantasy world where you can play as a tiny person in an interactive giantess story." },
+  { id: 'modern', name: 'Modern World', description: "A modern world, resembling our own - where anything can happen in the real world." },
+  { id: 'animals', name: 'Anthropomorphic animals', description: "A modern world inhabited by anthropomorphic animals in a realistic setting." },
+];
+
+export default function WorldPage() {
+  const params = useParams<{ world: string }>();
+'use client';
+
 import Link from 'next/link';
 import WorldSelector, { World } from '../../components/WorldSelector';
 
